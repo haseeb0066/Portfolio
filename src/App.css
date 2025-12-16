@@ -6,7 +6,7 @@ body {
 }
 
 section {
-  padding: 60px 20px;
+  padding: 5px 20px;
   max-width: 1000px;
   margin: auto;
 }
@@ -44,4 +44,43 @@ button {
   background: #fff;
   border-radius: 10px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.main-sections {
+  background-color: #d9b398;
+  padding: 40px 0;
+}
+
+.btn-link {
+  display: inline-block;
+  padding: 8px 8px;
+  background-color: #000;
+  color: #d9b398;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 6px;
+  border: 1px solid #d9b398;
+  transition: all 0.3s ease;
+}
+
+.btn-link:hover {
+  background-color: #d9b398;
+  color: #000;
+}
+
+.contact-link {
+  display: inline-block;
+  padding: 5px 8px;
+  background-color: #000;
+  color: #ca936d;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 6px;
+  border: 1px solid #d9b398;
+  transition: all 0.3s ease;
+}
+
+.contact-link:hover {
+  background-color: #d9b398;
+  color: #000;
 }
